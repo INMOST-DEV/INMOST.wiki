@@ -20,7 +20,6 @@ you have unarchived parmetis source code into the field to right to
 "Where is the source code" text then provide path to your "build" directory. 
 
 
-![Provide directories](cmake_parmetis_1.png)
 
 
 Before you click "Configure" button in CMake you have to provide cmake instructions for MPI library.
@@ -30,19 +29,16 @@ variable of type path on your own. Note that MPI libraries provided for INMOST l
 and ParMETIS library should match.
 
 
-![Enter custom MPI library](cmake_parmetis_2.png)
 
 
 Click "Configure" and select Visual Studio as your compiler. It is recommended that selected compiler match with compiler for INMOST library.
 
 
-![Select compiler](cmake_parmetis_4.png)
 
 
 Then click "Generate".
 
 
-![Configuration done](cmake_parmetis_4.png)
 
 
 Open your "build" directory and open generated ParMETIS.sln visual studio solution. Switch from Debug to Release mode in "Build/Configuration Manager" menu. Hit F7 to compile the library.
@@ -62,5 +58,4 @@ PARMETIS_INCLUDE_DIR of type path pointing to path_of_parmetis_source/include
 PARMETIS_LIBRARY of type filepath pointing to path_of_parmetis_build/libparmetis/Release/parmetis.lib
 
 
-![Specify ParMETIS for INMOST](cmake_parmetis_5.png)
 
