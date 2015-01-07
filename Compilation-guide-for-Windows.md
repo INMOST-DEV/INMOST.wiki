@@ -22,7 +22,7 @@ Obtain Microsoft Visual Studio Express
 Obtain Microsoft MPI
 
 
-Compile with ParMETIS
+[[Compile with ParMETIS|Compilation guide with ParMETIS on Windows]]
 
 
 Instructions for compilation with cygwin or mingw are wanted, please donate.
