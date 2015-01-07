@@ -13,16 +13,16 @@ Step by step debugging in parallel environment is possible with Microsoft Visual
 2010 Proffesional edition with MPI Cluster Debugger extension.
 
 
-[[Obtain CMake|Obtain CMake]]
+[[Obtain CMake|Obtain-CMake]]
 
 
-Obtain Microsoft Visual Studio Express
+[[Obtain Microsoft Visual Studio Express|Obtain-MSVC]]
 
 
-Obtain Microsoft MPI
+[[Obtain Microsoft MPI|Obtain-MSMPI]]
 
 
-[[Compile with ParMETIS|Compilation guide with ParMETIS on Windows]]
+[[Compile with ParMETIS|Compilation-ParMETIS]]
 
 
 Instructions for compilation with cygwin or mingw are wanted, please donate.
