@@ -1,3 +1,3 @@
 Welcome to the INMOST wiki!
 ======
-Compilation
+[[Compilation guides|Compilation]]
