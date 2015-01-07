@@ -2,7 +2,7 @@ Compiling INMOST on Windows
 ======
 
 The working compilation of INMOST library on Windows is possible provided you have CMake 
-and Microsoft Visual Studio Express installed on your system. 
+and Microsoft Visual Studio installed on your system. 
 
 
 In order to exploit INMOST library in parallel you have to provide any Message Passing Interface (MPI) library.
