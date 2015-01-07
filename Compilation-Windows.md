@@ -22,7 +22,7 @@ Step by step debugging in parallel environment is possible with Microsoft Visual
 [[Obtain Microsoft MPI|Obtain-MSMPI]]
 
 
-[[Compile with ParMETIS|Compilation-ParMETIS]]
+[[Compile with ParMETIS|Compilation-ParMETIS-Windows]]
 
 
 Instructions for compilation with cygwin or mingw are wanted, please donate.
