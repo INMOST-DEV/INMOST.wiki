@@ -28,4 +28,7 @@ Step by step debugging in parallel environment is possible with Microsoft Visual
 [[Compile INMOST with ParMETIS|Compilation-ParMETIS-Windows]]
 
 
+[[Compile INMOST with Zoltan|Compilation-Zoltan-Windows]]
+
+
 Instructions for compilation with cygwin or mingw are wanted, please donate.
