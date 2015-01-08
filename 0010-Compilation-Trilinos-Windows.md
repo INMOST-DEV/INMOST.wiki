@@ -36,6 +36,9 @@ If your MPI library cannot be detected automatically by CMake you should also cl
 MPI_INCLUDE_DIR of type PATH with path to include directory of your MPI library
 
 
+By default usage of Fortran compiler should be prohibited, but for any case search for Trilinos_ENABLE_Fortran and unset checkbox if it is set.
+
+
 Then you should search for the following fields and switch them to ON:
 
 
