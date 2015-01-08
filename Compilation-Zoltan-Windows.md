@@ -2,7 +2,7 @@ Compilation guide for INMOST with Zoltan on Windows
 ======
 
 
-This guide requires you to have CMake and Microsoft Visual Studio.
+This guide requires you to have CMake and Microsoft Visual Studio. Tested with Zoltan within Trilinos 11.12.1.
 
 
 While you can obtain standalone Zoltan package from official webpage, you would not be able to compile it without Trilinos package.
