@@ -128,7 +128,7 @@ ZOLTAN_INCLUDE_DIR of type PATH pointing to zoltan_build_path/packages/zoltan/sr
 ZOLTAN_LIBRARY of type FILEPATH pointing to zoltan_build_path/packages/zoltan/src/Release/zoltan.lib
 
 
-You options should match with the options on picture below.
+Your options should match with the options on picture below.
 
 
 [[pics/compile_zoltan_13.png]]
