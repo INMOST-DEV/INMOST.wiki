@@ -107,7 +107,12 @@ Hit F7, after some time you should see successful compilation.
 [[pics/compile_zoltan_11.png]]
 
 
-After successful compilation provide path for INMOST library. Since script for CMake that detect Zoltan library cannot distinguish between different folders you will have to copy all files from "trilinos_sorce_path/packages/zoltan/src/include" to "zoltan_build_path/packages/zoltan/src".
+After successful compilation provide path for INMOST library. 
+
+
+Since script for CMake that detect Zoltan library cannot distinguish between different folders you will have to copy all files from "trilinos_sorce_path/packages/zoltan/src/include" to "zoltan_build_path/packages/zoltan/src".
+
+
 After you have copied all the files open cmake-gui and by clicking to black triangle at the right end of the field after "Where to build the binaries" and choose your build directory for INMOST.
 
 
