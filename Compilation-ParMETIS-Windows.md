@@ -24,7 +24,11 @@ you have unarchived parmetis source code into the field to right to
 
 
 Before you click "Configure" button in CMake you have to provide cmake instructions for MPI library.
+
+
 You can either open CMakeLists.txt in source directory and add "find_package(MPI)" after "Project(ParMETIS)" words, then CMake will try to detect MPI library automatically. 
+
+
 Or you may click "Add Entry" button in CMake application and enter "MPI_INCLUDE_PATH" 
 variable of type path on your own. Note that MPI libraries provided for INMOST library 
 and ParMETIS library should match.
@@ -49,16 +53,28 @@ Open your "build" directory and open generated ParMETIS.sln visual studio soluti
 
 
 After successful compilation provide path for INMOST library. 
+
+
 Open cmake-gui and by clicking to black triangle at the right 
 end of the field after "Where to build the binaries" and choose 
 your build directory for INMOST.
 
 
 First activate USE_PARTITIONER_PARMETIS checkbox.
+
+
 Then add four entries through "Add Entry" button:
+
+
 METIS_INCLUDE_DIR of type path pointing to path_of_parmetis_source/metis/include
+
+
 METIS_LIBRARY of type filepath pointing to path_of_parmetis_build/libmetis/Release/libmetis.lib
+
+
 PARMETIS_INCLUDE_DIR of type path pointing to path_of_parmetis_source/include
+
+
 PARMETIS_LIBRARY of type filepath pointing to path_of_parmetis_build/libparmetis/Release/parmetis.lib
 
 
