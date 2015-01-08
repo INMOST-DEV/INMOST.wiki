@@ -9,10 +9,6 @@ In order to exploit INMOST library in parallel you have to provide any Message P
 Microsoft MPI is known to work.
 
 
-Step by step debugging in parallel environment is possible with Microsoft Visual Studio
-2010 Proffesional edition with MPI Cluster Debugger extension.
-
-
 [[Obtain CMake|0003-Obtain-CMake]]
 
 
