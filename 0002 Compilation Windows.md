@@ -18,7 +18,7 @@ Microsoft MPI is known to work.
 [[Obtain Microsoft MPI|0005-Obtain-MSMPI]]
 
 
-[[Compile INMOST|0006-Compile-INMOST-Windows]]
+[[Compile INMOST|0006-Compilation-INMOST-Windows]]
 
 
 [[Compile INMOST with ParMETIS|0007-Compilation-ParMETIS-Windows]]
