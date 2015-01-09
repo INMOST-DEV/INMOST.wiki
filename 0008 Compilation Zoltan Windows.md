@@ -109,11 +109,34 @@ Hit F7, after some time you should see successful compilation.
 
 After successful compilation provide path for INMOST library. 
 
+Now we should run installation script. In order to do that create zoltan_build_path/install directory. Then open CMake and fill two fields
 
-Since script for CMake that detect Zoltan library cannot distinguish between different folders you will have to copy all files from "trilinos_sorce_path/packages/zoltan/src/include" to "zoltan_build_path/packages/zoltan/src".
+
+CMAKE_INSTALL_PREFIX of type PATH with zoltan_build_path/install
 
 
-After you have copied all the files open cmake-gui and by clicking to black triangle at the right end of the field after "Where to build the binaries" and choose your build directory for INMOST.
+Trilinos_INSTALLATION_DIR of type PATH with zoltan_build_path/install
+
+
+Then click "Configure" and "Generate".
+
+
+Return to Visual Studio. There click "View/Solution Explorer".
+
+
+[[pics/compile_trilinos_8.png]]
+
+
+In "Solution Explorer" right click on "INSTALL" project and click "Build".
+
+
+[[pics/compile_trilinos_9.png]]
+
+
+In output you should see that all required header files and libraries were copied to trilinos_build_path/install directory.
+
+
+Open CMake again and by clicking to black triangle at the right end of the field after "Where to build the binaries" and choose your build directory for INMOST.
 
 
 [[pics/compile_zoltan_12.png]]
@@ -122,10 +145,10 @@ After you have copied all the files open cmake-gui and by clicking to black tria
 First activate USE_PARTITIONER_ZOLTAN checkbox. Then add two entries through "Add Entry" button: 
 
 
-ZOLTAN_INCLUDE_DIR of type PATH pointing to zoltan_build_path/packages/zoltan/src
+ZOLTAN_INCLUDE_DIR of type PATH pointing to zoltan_build_path/install/include
 
 
-ZOLTAN_LIBRARY of type FILEPATH pointing to zoltan_build_path/packages/zoltan/src/Release/zoltan.lib
+ZOLTAN_LIBRARY of type FILEPATH pointing to zoltan_build_path/install/lib/zoltan.lib
 
 
 Your options should match with the options on picture below.
