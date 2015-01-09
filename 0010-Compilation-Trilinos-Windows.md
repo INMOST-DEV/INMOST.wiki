@@ -5,10 +5,67 @@ Compilation guide for INMOST with Trilinos linear algebra packages on Windows
 This guide requires you to have CMake and Microsoft Visual Stuido. Tested with Epetra, AztecOO, Ifpack, Belos and ML packages from Trilinos 11.12.1.
 
 
+In order to compile trilinos linear algebra packages you would need to provide it BLAS and LAPACK. 
+
+
+Go to [http://icl.cs.utk.edu/lapack-for-windows/clapack/index.html](http://icl.cs.utk.edu/lapack-for-windows/clapack/index.html) and download an archive ending with CMAKE. You can try CLAPACK from official site [http://www.netlib.org/clapack/](http://www.netlib.org/clapack/) as well, but at the time it had no installation script which is necessery.  
+
+
+Unarchive CLAPACK into "clapack_source_path" and create "clapack_build_path". Open cmake-gui application and enter clapack_source_path into the field to the right from "Where is the source code" text and clapack_build_path into the field to the right from "Where to build the binaries".
+
+
+[[pics/compile_clapack_1.png]]
+
+
+Click "Configure" and select Visual Studio as your compiler, compiler should be the same as was for INMOST and would be for Trilinos. 
+
+
+[[pics/compile_clapack_2.png]]
+
+
+Create folder clapack_build_path/install for the place where libraries and headers will be installed later and in CMake click "Add Entry" button and enter:
+
+
+CMAKE_INSTALL_PREFIX of type PATH with clapack_build_path/install
+
+
+[[pics/compile_clapack_3.png]]
+
+
+Click "Configure" again and then click "Generate". Search for CLAPACK.sln file in clapack_build_path and open it.
+
+
+[[pics/compile_clapack_4.png]]
+
+
+Once Visual Studio is open go to "Build/Configuration Manager".
+
+
+[[pics/compile_zoltan_9.png]]
+
+
+And change "Debug" mode to "Release" mode.
+
+
+[[pics/compile_zoltan_10.png]]
+
+
+Now hit F7 button to compile CLAPACK library. After successful compilation go to "View/Solution Explorer".
+
+
+[[pics/compile_trilinos_8.png]]
+
+
+In "Solution Explorer" right click on "INSTALL" project and click "Build".
+
+
+[[pics/compile_clapack_5.png]]
+
+
+Now you are ready to compile Trilinos.
+
+
 You can download Trilinos package from [http://trilinos.org/download/](http://trilinos.org/download/). Please note that in order to download it you have to provide some basic information about yourself.
-
-
-In order to compile trilinos linear algebra packages you would need to provide it precompiled binaries of BLAS and LAPACK. If you fill lazy to compile them yourself you may search over internet for "blas_win32.lib" and "lapack_win32.lib". Here [https://code.google.com/p/ptam-gr/source/browse/trunk/src/PTAM/lib/?r=10](https://code.google.com/p/ptam-gr/source/browse/trunk/src/PTAM/lib/?r=10) are libraries that are known to work.
 
 
 After you have downloaded and unarchived Trilinos into "trilinos_source_path" create "trilinos_build_path". Open cmake-gui application and enter trilinos_source_path into the field to the right from "Where is the source code" text and trilinos_build_path into the field to the right from "Where to build the binaries".
@@ -17,13 +74,19 @@ After you have downloaded and unarchived Trilinos into "trilinos_source_path" cr
 Then hit "Configure" button, after some time CMake will provide you all the options that Trilinos offers.
 
 
-You will need to click "Add Entry" button and add two entries:
+You will need to click "Add Entry" button and add three entries one after another:
 
 
-TPL_BLAS_LIBRARIES of type FILEPATH and provide path to blas_win32.lib
+CLAPACK_DIR of type PATH and provide path to clapack_build_path/install
 
 
-TPL_LAPACK_LIBRARIES of type FILEPATH and provide path to lapack_win32.lib
+TPL_BLAS_LIBRARIES type PATH and provide path to clapack_build_path/install/lib/blas.lib
+
+
+TPL_LAPACK_LIBRARIES type PATH and provide path to clapack_build_path/install/lib/lapack.lib
+
+
+[[pics/compile_clapack_6.png]]
 
 
 After that if you want to use Trilinos solver in parallel you should 
