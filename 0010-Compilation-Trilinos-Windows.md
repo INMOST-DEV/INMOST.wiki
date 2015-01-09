@@ -96,13 +96,13 @@ After some time you should see that compilation was almost successful but one pr
 This may happen due to some bug in the tested version of Trilinos. Go to "View/Error List" in menu bar.
 
 
-[[pics/compile_trilinos_5.png]]
+[[pics/compile_trilinos_4.png]]
 
 
 Then double click on the first error illustrated on picture below (The second error does not prevent compilation, ignore it).
 
 
-[[pics/compile_trilinos_4.png]]
+[[pics/compile_trilinos_5.png]]
 
 
 Teuchos_as.hpp file should open up on line 614. Replace "t" variable with "in" variable and hit F7 again.
@@ -112,6 +112,45 @@ After some continuous time compilation will end successfully for all the project
 
 
 [[pics/compile_trilinos_6.png]]
+
+
+If you will look into trilinos_build_path/packages directory you will see a lot of libraries located separately.
+
+
+[[pics/compile_trilinos_7.png]]
+
+
+Since it wouldn't be comfortable to supply all this libraries one at a time, we should run installation script.
+
+
+In order to do that create trilinos_build_path/install directory. Then open CMake and fill two fields
+
+
+CMAKE_INSTALL_PREFIX of type PATH with trilinos_build_path/install
+
+
+Trilinos_INSTALLATION_DIR of type PATH with trilinos_build_path/install
+
+
+Then click "Configure" and "Generate".
+
+
+Return to Visual Studio. There click "View/Solution Explorer".
+
+
+[[pics/compile_trilinos_8.png]]
+
+
+In "Solution Explorer" right click on "INSTALL" project and click "Build".
+
+
+[[pics/compile_trilinos_9.png]]
+
+
+In output you should see that all required header files and libraries were copied to trilinos_build_path/install directory.
+
+
+[[pics/compile_trilinos_10.png]]
 
 
 Now you have to provide information about Trilinos to INMOST library.
