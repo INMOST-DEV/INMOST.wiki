@@ -153,4 +153,25 @@ In output you should see that all required header files and libraries were copie
 [[pics/compile_trilinos_10.png]]
 
 
-Now you have to provide information about Trilinos to INMOST library.
+Now you have to provide information about Trilinos to INMOST library. Open CMake again and by clicking to black triangle at the right end of the field after "Where to build the binaries" and choose your build directory for INMOST.
+
+
+[[pics/compile_trilinos_11.png]]
+
+
+Find and activate USE_SOLVER_TRILINOS checkbox, then click "Add Entry" and enter the following:
+
+
+TRILINOS_PATH of type PATH with trilinos_build_path/install
+
+
+[[pics/compile_trilinos_12.png]]
+
+
+Then when you click "Configure" CMake should provide you with information on Trilinos:
+
+
+[[pics/compile_trilinos_13.png]]
+
+
+Click "Generate".
