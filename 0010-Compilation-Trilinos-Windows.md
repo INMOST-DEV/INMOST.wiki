@@ -54,9 +54,6 @@ Trilinos_ENABLE_Belos
 Trilinos_ENABLE_ML
 
 
-Trilinos_ENABLE_Epetra
-
-
 Trilinos_ENABLE_Ifpack
 
 
