@@ -174,4 +174,4 @@ Then when you click "Configure" CMake should provide you with information on Tri
 [[pics/compile_trilinos_13.png]]
 
 
-Click "Generate".
+Click "Generate" and now you can compile INMOST with Trilinos.
