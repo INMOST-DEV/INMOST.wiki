@@ -109,7 +109,10 @@ Proposed enumeration for documents:
 4000-4999 - Benchmarking, testing
 
 
-5000-9899 - Reserved for extensions
+5000-5999 - Technical proposals
+
+
+6000-9899 - Reserved for extensions
 
 
 9900-9999 - Rules for writing Wiki, proposals
