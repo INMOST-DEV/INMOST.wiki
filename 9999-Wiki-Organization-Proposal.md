@@ -73,7 +73,7 @@ Proposed enumeration for documents:
 2001-2199 - Coding style, DO's, DONT's, commenting and documenting code
 
 
-2200-2299 - Optimization and debugging INMOST in parallel
+2200-2299 - Optimizing and debugging INMOST in parallel
 
 
 2300-2999 - Reserved
@@ -106,7 +106,10 @@ Proposed enumeration for documents:
 3700-3999 - Reserved for technical description
 
 
-4000-9899 - Reserved for extensions
+4000-4999 - Benchmarking, testing
+
+
+5000-9899 - Reserved for extensions
 
 
 9900-9999 - Rules for writing Wiki, proposals
