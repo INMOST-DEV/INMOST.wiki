@@ -5,7 +5,7 @@ Compilation Guide for INMOST with PETSc linear solvers
 Download PETSc from [http://www.mcs.anl.gov/petsc/download/index.html](http://www.mcs.anl.gov/petsc/download/index.html)
 
 
-In order to compile PETSc you will need to obtain and install Cygwin with python and developer tools.
+In order to compile PETSc you will need to obtain and install Cygwin with python and developer tools. You can obtain Cygwin from [https://www.cygwin.com/](https://www.cygwin.com/), search from setup-x86.exe, or setup-x86_64.exe.
 
 
 Guides for compiling PETSc with Cygwin on Windows are available here:
