@@ -80,7 +80,7 @@ You will need to click "Add Entry" button and add three entries one after anothe
 CLAPACK_DIR of type PATH and provide path to clapack_build_path/install
 
 
-TPL_BLAS_LIBRARIES type PATH and provide path to clapack_build_path/install/lib/blas.lib
+TPL_BLAS_LIBRARIES type PATH and provide path to clapack_build_path/install/lib/blas.lib;clapack_build_path/install/lib/libf2c.lib
 
 
 TPL_LAPACK_LIBRARIES type PATH and provide path to clapack_build_path/install/lib/lapack.lib
