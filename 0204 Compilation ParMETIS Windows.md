@@ -80,3 +80,5 @@ PARMETIS_LIBRARY of type filepath pointing to path_of_parmetis_build/libparmetis
 
 [[pics/cmake_parmetis_5.png]]
 
+
+As a result you will be able to use Partitioner::Parmetis in Partitioner::SetMethod.
