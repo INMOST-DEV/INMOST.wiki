@@ -35,6 +35,12 @@ From there run
 c:\cygwin\bin\mintty.exe
 
 
+or if your Cygwin installation path is different
+
+
+cygwin_install_path\bin\mintty.exe
+
+
 Type and run 'cl' command from appeared console, it should not complain that it cannot find any shared libraries.
 
 
