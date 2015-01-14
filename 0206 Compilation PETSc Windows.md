@@ -86,7 +86,7 @@ Copy and enter make command with PETSC_ARCH and PETSC_DIR as script output sugge
 [[pics/compile_petsc_7.png]]
 
 
-Fill free to skip this tests.
+Fill free to skip this tests. Now you have finished with Cygwin, run command 'mv /usr/bin/Cygwin-link.exe /usr/bin/link.exe' to reverse changes we made before and you may close Cygwin console.
 
 
 Now open Notepad where you have memorized two variables: PETSC_DIR and PETSC_ARCH, which were told to you by PETSc configuration script. If you have not memorized them then go to petsc_source_directory open configure.log and search for those variables.
