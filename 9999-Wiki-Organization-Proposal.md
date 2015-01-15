@@ -106,13 +106,16 @@ Proposed enumeration for documents:
 3700-3999 - Reserved for technical description
 
 
-4000-4999 - Benchmarking, testing
+4000-4999 - Benchmarking
 
 
-5000-5999 - Technical proposals
+5000-5999 - Testing
 
 
-6000-9899 - Reserved for extensions
+6000-6999 - Technical proposals
+
+
+7000-9899 - Reserved for extensions
 
 
 9900-9999 - Rules for writing Wiki, proposals
