@@ -4,9 +4,9 @@ Welcome to the INMOST wiki!
 
 
 
-Tests:
+Reporting issues and preparing tests:
 
-[[Guide for testing|5000-Tests]]
+[[Guide for testing|5000-Testing]]
 
 Please read before writing Wiki articles:
 
