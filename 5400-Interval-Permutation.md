@@ -2,7 +2,7 @@ Testing interval permutation in Solver
 =====
 
 
-This test is located in Tests/test300
+This test is located in Tests/solver_test000
 
 
 Solvers should accept intervals without dependence on their order.
