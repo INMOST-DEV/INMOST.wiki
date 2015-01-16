@@ -59,7 +59,7 @@ Now switch to the petsc_source_dir directory. Type 'bin/win32fe/win32fe.exe cl' 
 [[pics/compile_petsc_4.png]]
 
 
-Now for win32fe.exe to be accessable from console type 'export PATH="$PATH:`pwd`/bin/win32fe"'. Check that you can run win32fe from console
+Now for win32fe.exe to be accessable from console type 'export PATH="$PATH:\`pwd\`/bin/win32fe"'. Check that you can run win32fe from console
 
 
 [[pics/compile_petsc_5.png]]
