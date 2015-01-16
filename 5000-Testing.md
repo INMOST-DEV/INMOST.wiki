@@ -4,7 +4,13 @@ Testing INMOST library
 This page describe self-tests performed within INMOST.
 
 
-[[Test for sorted intervals in Solver|5400-test300]]
+##Mesh tests
+
+
+##Solver tests
+[[Test for sorted intervals in Solver|5400-Interval-Permutation]]
+
+
 
 
 How to:
