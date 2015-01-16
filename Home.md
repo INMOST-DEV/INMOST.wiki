@@ -1,13 +1,19 @@
 Welcome to the INMOST wiki!
 ======
-[[Compilation guides|0100-Compilation]]
 
+Compiling INMOST:
+
+
+[[Compilation guides|0100-Compilation]]
 
 
 Reporting issues and preparing tests:
 
+
 [[Guide for testing|5000-Testing]]
 
+
 Please read before writing Wiki articles:
+
 
 [[Wiki Organization Proposal|9999-Wiki-Organization-Proposal]]
