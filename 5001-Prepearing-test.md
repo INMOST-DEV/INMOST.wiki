@@ -6,7 +6,7 @@ This page will guide you through how you can prepear test for INMOST.
 
 
 ##Naming test. 
-=====
+
 Following naming convention should be used for tests:
 
 
