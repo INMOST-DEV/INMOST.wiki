@@ -8,7 +8,7 @@ This page describe self-tests performed within INMOST.
 
 
 ##Solver tests
-[[Test for sorted intervals in Solver|5400-Interval-Permutation]]
+[[Test for interval permutation in Solver|5400-Interval-Permutation]]
 
 
 
