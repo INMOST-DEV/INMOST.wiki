@@ -34,5 +34,5 @@ Will generate lots of solver_test001_* tests.
 ##Source
 
 
-Source code is adopted from examples/MatSolve
-MatrixMarket [http://math.nist.gov/MatrixMarket/](http://math.nist.gov/MatrixMarket/)
+* Source code is adopted from examples/MatSolve
+* MatrixMarket [http://math.nist.gov/MatrixMarket/](http://math.nist.gov/MatrixMarket/)
