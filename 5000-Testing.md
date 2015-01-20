@@ -7,7 +7,7 @@ This page describe self-tests performed within INMOST.
 ##Mesh tests
 
 
-[[Checkerboard redistribution pattern for grid|5300-Checkerboard]]
+[[Checkerboard redistribution pattern for grid|5300-Chessboard-Redistribute]]
 
 
 ##Solver tests
