@@ -16,7 +16,7 @@ This page describe self-tests performed within INMOST.
 [[Test for interval permutation in Solver|5400-Interval-Permutation]]
 
 
-[[Crunching all the MatrixMarket collections with internal solver|5401-MatrixMarket-Collections]]
+[[Test solvers on MatrixMarket collections|5401-MatrixMarket-Collections]]
 
 
 
