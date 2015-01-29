@@ -1,6 +1,7 @@
 Compiling INMOST with ParMETIS on Windows
 ======
 
+INMOST may be configured with optional ParMETIS support. In this case INMOST will support calling graph partitioner from ParMETIS package, i.e. you will be able to use Partitioner::Parmetis in Partitioner::SetMethod.
 
 INMOST is compatible with ParMETIS version 4.0.3 and known to compile well with Visual Studio.
 

@@ -1,6 +1,8 @@
 Compilation guide for INMOST with Zoltan on Windows
 ======
 
+INMOST may be configured with optional Zoltan support. In this case INMOST will support calling graph partitioners from Zoltan package, i.e. you will be able to use Partitioner::Zoltan_RCB, Partitioner::Zoltan_RIB, Partitioner::Zoltan_HSFC, Partitioner::Zoltan_PHG in Partitioner::SetMethod. 
+If you also provide Parmetis or Scotch libraries to Zoltan then you will be able to use Partitioner::Zoltan_Parmetis or Partitioner::Zoltan_Scotch.
 
 This guide requires you to have CMake and Microsoft Visual Studio. Tested with Zoltan within Trilinos 11.12.1.
 
@@ -161,9 +163,3 @@ Then click "Configure" and "Generate".
 
 
 Now if you will try to compile INMOST library with Zoltan it will complain that included file "zoltan_types.h" includes absent file "unistd.h". You can safely change "unistd.h" to "io.h" and proceed with compilation.
-
-
-As a result you will be able to use Partitioner::Zoltan_RCB, Partitioner::Zoltan_RIB, 
-Partitioner::Zoltan_HSFC, Partitioner::Zoltan_PHG in Partitioner::SetMethod. 
-If you have also provided Parmetis or Scotch libraries to Zoltan then you will be 
-able to use Partitioner::Zoltan_Parmetis or Partitioner::Zoltan_Scotch.

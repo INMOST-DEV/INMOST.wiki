@@ -1,6 +1,8 @@
 Compiling INMOST with PETSc on Linux
 ======
 
+INMOST may be configured with optional PETSc support. In this case INMOST will support calling linear solvers from PETSc package, i.e. you will be able to activate Solver::PETSc package in Solver::Solver constructor.
+
 INMOST requires PETSc version 3.5.0 or higher.
 
 ## Compiling PETSc

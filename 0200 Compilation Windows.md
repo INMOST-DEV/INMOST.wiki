@@ -20,6 +20,7 @@ Microsoft MPI is known to work.
 
 [[Compile INMOST|0203-Compilation-INMOST-Windows]]
 
+The following guides will show how to compile INMOST with optional third party packages.
 
 [[Compile INMOST with ParMETIS|0204-Compilation-ParMETIS-Windows]]
 

@@ -1,6 +1,8 @@
 Compiling INMOST with Trilinos on Linux
 ======
 
+INMOST may be configured with optional Trilinos support. In this case INMOST will support calling linear solvers from Trilinos package, i.e. you will be able to activate Solver::Trilinos_Aztec, Solver::Trilinos_ML, Solver::Trilinos_Ifpack, Solver::Trilinos_Belos packages in Solver::Solver constructor.
+
 INMOST is known to work with Trilinos version 11.12.1.
 
 ## Compiling Trilinos
