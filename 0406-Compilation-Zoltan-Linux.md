@@ -22,6 +22,6 @@ Note, if you do not want to use Trilinos solvers, remove all `Trilinos_ENABLE_*`
 cd "$INMOST_ROOT"
 mkdir -p INMOST-build
 cd INMOST-build
-cmake -DUSE_PARTITIONER_ZOLTAN=ON -DZOLTAN_DIR="$TRILINOS_INSTALL_PATH" ../INMOST-master
+cmake -DUSE_PARTITIONER_ZOLTAN=ON -DZOLTAN_DIR="$TRILINOS_INSTALL_PATH" ../INMOST-0.1
 make all
 ```

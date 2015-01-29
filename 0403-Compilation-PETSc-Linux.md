@@ -41,7 +41,7 @@ CMake will detect your PETSc installation if both variables are present.
 cd "$INMOST_ROOT"
 mkdir -p INMOST-build
 cd INMOST-build
-cmake -DUSE_SOLVER_PETSC=ON ../INMOST-master
+cmake -DUSE_SOLVER_PETSC=ON ../INMOST-0.1
 make all
 ```
 
@@ -61,7 +61,7 @@ make all
 cd "$INMOST_ROOT"
 mkdir -p INMOST-build-intel
 cd INMOST-build-intel
-cmake -DCMAKE_C_COMPILER=icc -DCMAKE_CXX_COMPILER=icpc -DUSE_SOLVER_PETSC=ON ../INMOST-master
+cmake -DCMAKE_C_COMPILER=icc -DCMAKE_CXX_COMPILER=icpc -DUSE_SOLVER_PETSC=ON ../INMOST-0.1
 make all
 ```
 
@@ -75,7 +75,7 @@ make all
 cd "$INMOST_ROOT"
 mkdir -p INMOST-build-intel
 cd INMOST-build-intel
-cmake -DCMAKE_C_COMPILER=icc -DCMAKE_CXX_COMPILER=icpc -DMPI_C_COMPILER=mpiicc -DMPI_CXX_COMPILER=mpiicpc -DUSE_SOLVER_PETSC=ON ../INMOST-master
+cmake -DCMAKE_C_COMPILER=icc -DCMAKE_CXX_COMPILER=icpc -DMPI_C_COMPILER=mpiicc -DMPI_CXX_COMPILER=mpiicpc -DUSE_SOLVER_PETSC=ON ../INMOST-0.1
 make all
 ```
 
@@ -89,7 +89,7 @@ make all
 cd "$INMOST_ROOT"
 mkdir -p INMOST-build-intel
 cd INMOST-build-intel
-cmake -DCMAKE_C_COMPILER=icc -DCMAKE_CXX_COMPILER=icpc -DMPI_C_COMPILER="$PETSC_DIR/$PETSC_ARCH/bin/mpicc" -DMPI_CXX_COMPILER="$PETSC_DIR/$PETSC_ARCH/bin/mpic++" -DMPIEXEC="$PETSC_DIR/$PETSC_ARCH/bin/mpiexec" -DUSE_SOLVER_PETSC=ON ../INMOST-master
+cmake -DCMAKE_C_COMPILER=icc -DCMAKE_CXX_COMPILER=icpc -DMPI_C_COMPILER="$PETSC_DIR/$PETSC_ARCH/bin/mpicc" -DMPI_CXX_COMPILER="$PETSC_DIR/$PETSC_ARCH/bin/mpic++" -DMPIEXEC="$PETSC_DIR/$PETSC_ARCH/bin/mpiexec" -DUSE_SOLVER_PETSC=ON ../INMOST-0.1
 make all
 ```
 
