@@ -1,4 +1,4 @@
-Compiling INMOST with ParMETIS on Windows
+Compiling INMOST with ParMETIS on Linux
 ======
 
 INMOST requires ParMETIS version 4.0 or higher.
