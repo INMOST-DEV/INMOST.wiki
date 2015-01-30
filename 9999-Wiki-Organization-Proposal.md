@@ -95,7 +95,7 @@ Proposed enumeration for documents:
 3300-3399 - Organization for mesh modification in parallel
 
 
-3400-3499 - Organization of Solver::Vector and Solver::Matrix, description of algorithms for INNER_ILU2 and INNER_DDPQILUC2
+3400-3499 - Organization of Solver::Vector and Solver::Matrix, description of algorithms for INNER_ILU2 and INNER_MLILUC
 
 
 3500-3599 - Description of automatic discretization algorithms
