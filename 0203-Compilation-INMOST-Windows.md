@@ -139,7 +139,7 @@ In output window it should report you destination where it installs library, hea
 Now you are ready to use INMOST. Check examples for practice of using INMOST.
 
 
-When you are developing your application with INMOST library it is recommended that you use INMOST in Debug mode. This will activate numerous internal checks within INMOST which will help you to narrow the problem. Once you are done you'd better use Release mode. In order to switch the mode go to "Build/Configuration Manager".
+When you are developing your application with INMOST library it is recommended that you use the library in Debug mode. This will activate numerous internal checks within the library. Once you are done you'd better use Release mode. In order to switch the mode go to "Build/Configuration Manager".
 
 
 [[pics/compile_inmost_13.png]]
