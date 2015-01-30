@@ -137,7 +137,13 @@ Proposed enumeration for documents:
 6000-6999 - Technical proposals
 
 
-7000-9899 - Reserved for extensions
+7000-7099 - Porting guides from MOAB, MSTK, FMDB STK for mesh
+
+
+7100-7199 - Porting guides from PETSc, Trilinos, etc for solvers
+
+
+7200-9899 - Reserved for extensions
 
 
 9900-9999 - Rules for writing Wiki, proposals
