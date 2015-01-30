@@ -10,6 +10,9 @@ This page describe self-tests performed within INMOST.
 [[Checkerboard redistribution pattern for grid|5300-Chessboard-Redistribute]]
 
 
+[[Testing mesh partition|5301 Partitioner Components]]
+
+
 ##Solver tests
 
 
