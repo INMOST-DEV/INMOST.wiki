@@ -106,13 +106,13 @@ Double click on Visual Studio solution file INMOST.sln. Hit F7 to compile librar
 [[pics/compile_inmost_7.png]]
 
 
-After successfull compilation in case you have activated `COMPILE_TESTS` before you may go to "View/Solution Explorer".
+Compilation should end successfully. In the case you have activated `COMPILE_TESTS` you may go to "View/Solution Explorer".
 
 
 [[pics/compile_inmost_8.png]]
 
 
-There you can find "RUN_TESTS" project in the list, right click it and then click build.
+There you can find "RUN_TESTS" project in the list, right click on it and then click build.
 
 
 [[pics/compile_inmost_9.png]]
