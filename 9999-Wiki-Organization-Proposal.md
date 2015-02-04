@@ -39,6 +39,7 @@ Proposed enumeration for documents:
 
 1000 - Introduction for User Guide
 
+* Collection of links
 
 1001-1199 - Reserved for Domain class, using external tools to make domains, import/export of domain, examples
 
