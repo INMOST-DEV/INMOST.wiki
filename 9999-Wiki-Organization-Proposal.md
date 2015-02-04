@@ -115,7 +115,12 @@ Proposed enumeration for documents:
 
 1700-1799 - Examples for cross-module usage
 
+
 1800 List of all examples
+
+
+1801 Compiling your projects with INMOST using cmake
+
 
 1801-1999 - Reserved for future
 
