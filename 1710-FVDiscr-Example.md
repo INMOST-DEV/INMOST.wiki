@@ -5,6 +5,7 @@ The code for this example is located in `examples/FVDiscr`
 ## Brief
 
 This example uses simple two-point FVM scheme to solve Poisson's equation in unit cube domain.
+The following classes are used: `Mesh`, `Partitioner`, `Solver`.
 
 ## Description
 This examples is used to solve the problem _div(K grad U) = f_ with Dirichlet boundary conditions, where _K_ is unit tensor and the right-hand side  _f_ is computed from the exact solution: _U = sin(PI·x)·sin(PI·y)·sin(PI·z)_.
