@@ -4,6 +4,10 @@
 
 [[Parallel Grid Generation Example|1390-GridGen-Example]]
 
+## Examples for Solver class
+
+[[Solve the Matrix stored in mtx format|1590-MatSolve-Example]]
+
 ## Examples for cross-module usage
 
 [[Parallel Finite Volume Discretization|1710-FVDiscr-Example]]
