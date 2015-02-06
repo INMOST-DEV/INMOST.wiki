@@ -26,10 +26,10 @@ Open cmake-gui application and enter trilinos_source_path into the field to the 
 Then as Zoltan guide suggests click "Add Entry" button and add following entries:
 
 
-Trilinos_ENABLE_ALL_PACKAGES as BOOL with unset checkbox
+`Trilinos_ENABLE_ALL_PACKAGES` as `BOOL` with unset checkbox
 
 
-Trilinos_ENABLE_ZOLTAN as BOOL with set checkbox
+`Trilinos_ENABLE_ZOLTAN` as `BOOL` with set checkbox
 
 
 [[pics/compile_zoltan_2.png]]
