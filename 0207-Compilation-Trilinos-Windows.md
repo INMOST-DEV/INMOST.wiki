@@ -28,7 +28,7 @@ Click "Configure" and select Visual Studio as your compiler, compiler should be 
 Create folder clapack_build_path/install for the place where libraries and headers will be installed later and in CMake click "Add Entry" button and enter:
 
 
-CMAKE_INSTALL_PREFIX of type PATH with clapack_build_path/install
+`CMAKE_INSTALL_PREFIX` of type `PATH` with clapack_build_path/install
 
 
 [[pics/compile_clapack_3.png]]
@@ -79,47 +79,47 @@ Then hit "Configure" button, after some time CMake will provide you all the opti
 You will need to click "Add Entry" button and add three entries one after another:
 
 
-CLAPACK_DIR of type PATH and provide path to clapack_build_path/install
+`CLAPACK_DIR` of type `PATH` and provide path to clapack_build_path/install
 
 
-TPL_BLAS_LIBRARIES type PATH and provide path to clapack_build_path/install/lib/blas.lib;clapack_build_path/install/lib/libf2c.lib
+`TPL_BLAS_LIBRARIES` type `PATH` and provide path to clapack_build_path/install/lib/blas.lib;clapack_build_path/install/lib/libf2c.lib
 
 
-TPL_LAPACK_LIBRARIES type PATH and provide path to clapack_build_path/install/lib/lapack.lib
+`TPL_LAPACK_LIBRARIES` type `PATH` and provide path to clapack_build_path/install/lib/lapack.lib
 
 
 [[pics/compile_clapack_6.png]]
 
 
 After that if you want to use Trilinos solver in parallel you should 
-enter into search field TPL_ENABLE_MPI and set the checkbox. 
+enter into search field `TPL_ENABLE_MPI` and set the checkbox. 
 
 
 If your MPI library cannot be detected automatically by CMake you should also click "Add Entry" button and provide
 
 
-MPI_INCLUDE_DIR of type PATH with path to include directory of your MPI library
+`MPI_INCLUDE_DIR` of type PATH with path to include directory of your MPI library
 
 
-By default usage of Fortran compiler should be prohibited, but for any case search for Trilinos_ENABLE_Fortran and unset checkbox if it is set.
+By default usage of Fortran compiler should be prohibited, but for any case search for `Trilinos_ENABLE_Fortran` and unset checkbox if it is set.
 
 
 Then you should search for the following fields and switch them to ON:
 
 
-Trilinos_ENABLE_Epetra
+`Trilinos_ENABLE_Epetra`
 
 
-Trilinos_ENABLE_AztecOO
+`Trilinos_ENABLE_AztecOO`
 
 
-Trilinos_ENABLE_Belos
+`Trilinos_ENABLE_Belos`
 
 
-Trilinos_ENABLE_ML
+`Trilinos_ENABLE_ML`
 
 
-Trilinos_ENABLE_Ifpack
+`Trilinos_ENABLE_Ifpack`
 
 
 Then click "Configure". After some time you should see that configuration completed successfully. 
@@ -188,10 +188,10 @@ Since it wouldn't be comfortable to supply all this libraries one at a time, we 
 In order to do that create trilinos_build_path/install directory. Then open CMake and fill two fields
 
 
-CMAKE_INSTALL_PREFIX of type PATH with trilinos_build_path/install
+`CMAKE_INSTALL_PREFIX` of type `PATH` with trilinos_build_path/install
 
 
-Trilinos_INSTALLATION_DIR of type PATH with trilinos_build_path/install
+`Trilinos_INSTALLATION_DIR` of type `PATH` with trilinos_build_path/install
 
 
 Then click "Configure" and "Generate".
@@ -221,10 +221,10 @@ Now you have to provide information about Trilinos to INMOST library. Open CMake
 [[pics/compile_trilinos_11.png]]
 
 
-Find and activate USE_SOLVER_TRILINOS checkbox, then click "Add Entry" and enter the following:
+Find and activate `USE_SOLVER_TRILINOS` checkbox, then click "Add Entry" and enter the following:
 
 
-TRILINOS_PATH of type PATH with trilinos_build_path/install
+`TRILINOS_PATH` of type `PATH` with trilinos_build_path/install
 
 
 [[pics/compile_trilinos_12.png]]
