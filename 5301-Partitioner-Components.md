@@ -33,7 +33,7 @@ The second parameter is the desired partitioner:
 -1 - No partitioner
 ```
 
-Optional third parameter is used to define ParMETIS action (default: 0):
+Optional third parameter is used to define ParMETIS or Zoltan action (default: 0):
 ```
 0 - Partition
 1 - Repartition
