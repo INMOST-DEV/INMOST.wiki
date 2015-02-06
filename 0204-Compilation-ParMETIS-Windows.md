@@ -10,7 +10,7 @@ Download ParMETIS version 4.0.3 from [http://glaros.dtc.umn.edu/gkhome/metis/par
 
 
 ParMETIS installation guide recommends that you visit metis/include/methis.h and choose 
-IDXTYPEWIDTH and REALTYPEWIDTH to be 32 or 64. If you expect large meshes you may change IDXTYPEWIDTH to 64.
+IDXTYPEWIDTH and REALTYPEWIDTH to be 32 or 64. If you expect large meshes you may change `IDXTYPEWIDTH` to 64.
 
 
 Create "build" directory where visual studio project will be created.
@@ -27,10 +27,10 @@ you have unarchived parmetis source code into the field to right to
 Before you click "Configure" button in CMake you have to provide cmake instructions for MPI library.
 
 
-You can either open CMakeLists.txt in source directory and add "find_package(MPI)" after "Project(ParMETIS)" words, then CMake will try to detect MPI library automatically. 
+You can either open CMakeLists.txt in source directory and add `find_package(MPI)` after `Project(ParMETIS)` words, then CMake will try to detect MPI library automatically. 
 
 
-Or you may click "Add Entry" button in CMake application and enter "MPI_INCLUDE_PATH" 
+Or you may click "Add Entry" button in CMake application and enter `MPI_INCLUDE_PATH`
 variable of type path on your own. Note that MPI libraries provided for INMOST library 
 and ParMETIS library should match.
 
@@ -61,22 +61,22 @@ end of the field after "Where to build the binaries" and choose
 your build directory for INMOST.
 
 
-First activate USE_PARTITIONER_PARMETIS checkbox.
+First activate `USE_PARTITIONER_PARMETIS` checkbox.
 
 
 Then add four entries through "Add Entry" button:
 
 
-METIS_INCLUDE_DIR of type path pointing to path_of_parmetis_source/metis/include
+`METIS_INCLUDE_DIR` of type `PATH` pointing to path_of_parmetis_source/metis/include
 
 
-METIS_LIBRARY of type filepath pointing to path_of_parmetis_build/libmetis/Release/libmetis.lib
+`METIS_LIBRARY` of type `FILEPATH` pointing to path_of_parmetis_build/libmetis/Release/libmetis.lib
 
 
-PARMETIS_INCLUDE_DIR of type path pointing to path_of_parmetis_source/include
+`PARMETIS_INCLUDE_DIR` of type `PATH` pointing to path_of_parmetis_source/include
 
 
-PARMETIS_LIBRARY of type filepath pointing to path_of_parmetis_build/libparmetis/Release/parmetis.lib
+`PARMETIS_LIBRARY` of type `FILEPATH` pointing to path_of_parmetis_build/libparmetis/Release/parmetis.lib
 
 
 [[pics/cmake_parmetis_5.png]]
