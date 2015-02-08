@@ -25,3 +25,6 @@ cd INMOST-build
 cmake -DUSE_PARTITIONER_ZOLTAN=ON -DZOLTAN_DIR="$TRILINOS_INSTALL_PATH" ../INMOST-0.1
 make all
 ```
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/0406-Compilation-Zoltan-Linux.md?pixel)](https://github.com/igrigorik/ga-beacon)

@@ -35,3 +35,5 @@ The following guides will show how to compile INMOST with optional third party p
 
 
 Instructions for compilation with cygwin or mingw are wanted, please donate.
+
+[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/0200-Compilation-Windows.md?pixel)](https://github.com/igrigorik/ga-beacon)

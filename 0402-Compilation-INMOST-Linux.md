@@ -70,3 +70,6 @@ If you want to use different compilers, you should provide them using CMake para
 cmake -DCMAKE_C_COMPILER=icc -DCMAKE_CXX_COMPILER=icpc ../INMOST-0.1/
 make all
 ```
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/0402-Compilation-INMOST-Linux.md?pixel)](https://github.com/igrigorik/ga-beacon)

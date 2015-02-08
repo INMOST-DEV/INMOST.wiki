@@ -94,3 +94,5 @@ make all
 ```
 
 Refer to your MPI manual and compiler documentation for further information.
+
+[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/0403-Compilation-PETSc-Linux.md?pixel)](https://github.com/igrigorik/ga-beacon)

@@ -43,3 +43,5 @@ Optional third parameter is used to define ParMETIS or Zoltan action (default: 0
 ##CMake tests
 
 If `USE_MPI` is activated and CMake have variable `${MPIEXEC}` set up correctly then the test will seed `pmesh_test001_*_np_*` tests for available partitioners and `np=2,4` with included Menger Sponge 9x9x9 mesh.
+
+[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/5301-Partitioner-Components.md?pixel)](https://github.com/igrigorik/ga-beacon)

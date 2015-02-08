@@ -163,3 +163,7 @@ Then click "Configure" and "Generate".
 
 
 Now if you will try to compile INMOST library with Zoltan it will complain that included file "zoltan_types.h" includes absent file "unistd.h". You can safely change "unistd.h" to "io.h" and proceed with compilation.
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/0205-Compilation-Zoltan-Windows.md?pixel)](https://github.com/igrigorik/ga-beacon)
+

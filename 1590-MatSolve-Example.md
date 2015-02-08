@@ -42,3 +42,6 @@ norms: 0.00276518
 4 processors solved in 0.95183 secs with 4 iterations to 1.37095e-06 norm matrix "/tmp/A.mtx" vector "/tmp/b.rhs" true residual ||Ax-b||/||b|| 6.37997e-07
 reason: converged due to relative tolerance
 ```
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/1509-MatSolve-Example.md?pixel)](https://github.com/igrigorik/ga-beacon)

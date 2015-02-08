@@ -45,3 +45,6 @@ $ paraview --data=/tmp/grid-32-32-32.pvtk
 You can view the following tags:
 - `P_OWNER_PROCESSOR` – partitioning to processors
 - `GLOBAL_ID` – global cell ID number
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/1390-GridGen-Example.md?pixel)](https://github.com/igrigorik/ga-beacon)

@@ -28,3 +28,6 @@ How to:
 * [[Prepare test case|5002-Prepearing-Test]]
 * [[Hints on automatizing criteria|5003-Hint]]
 * [[Organize tests with CMake|5004-Testing-With-CMake]]
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/5000-Testing.md?pixel)](https://github.com/igrigorik/ga-beacon)

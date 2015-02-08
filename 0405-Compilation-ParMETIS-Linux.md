@@ -25,3 +25,5 @@ cmake -DUSE_PARTITIONER_PARMETIS=ON -DPARMETIS_DIR="$PETSC_DIR/$PETSC_ARCH" ../I
 make all
 ```
 
+
+[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/0405-Compilation-ParMETIS-Linux.md?pixel)](https://github.com/igrigorik/ga-beacon)

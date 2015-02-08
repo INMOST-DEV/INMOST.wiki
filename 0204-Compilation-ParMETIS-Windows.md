@@ -83,3 +83,5 @@ Then add four entries through "Add Entry" button:
 
 
 As a result you will be able to use Partitioner::Parmetis in Partitioner::SetMethod.
+
+[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/0204-Compilation-ParMETIS-Windows.md?pixel)](https://github.com/igrigorik/ga-beacon)

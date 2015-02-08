@@ -66,3 +66,6 @@ cd INMOST-build
 cmake -DUSE_SOLVER_TRILINOS=ON -DTRILINOS_PATH="$TRILINOS_INSTALL_PATH" ../INMOST-0.1
 make all
 ```
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/0404-Compilation-Trilinos-Linux.md?pixel)](https://github.com/igrigorik/ga-beacon)
