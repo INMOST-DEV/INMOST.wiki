@@ -22,6 +22,7 @@ This page describe self-tests performed within INMOST.
 [[Test solvers on MatrixMarket collections|5401-MatrixMarket-Collections]]
 
 
+[[Test solvers on 3D Poisson equation|5402-Poisson-Equation]]
 
 How to:
 * [[Report new issue|5001-Reporting-Issue]]
