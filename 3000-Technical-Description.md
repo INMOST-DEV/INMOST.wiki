@@ -1,0 +1,8 @@
+# Technical Description
+
+Detailed technical description will be added in coming weeks.
+
+## References
+
+- Yu. Vassilevski, I. Konshin, G. Kopytov, K. Terekhov. INMOST – a software platform and a graphical environment for development of parallel numerical models on general meshes. ISBN 978-5-211-06480-5 (in Russian) [(PDF)](http://dodo.inm.ras.ru/inmost/INMOST_Book.pdf)
+

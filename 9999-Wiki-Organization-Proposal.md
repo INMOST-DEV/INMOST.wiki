@@ -113,7 +113,7 @@ Proposed enumeration for documents:
 1600-1699 - reserved for NonlinearSolver class
 
 
-1700-1799 - Examples for cross-module usage
+1700-1799 - Examples for multiple modules usage
 
 
 1800 List of all examples

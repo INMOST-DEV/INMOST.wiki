@@ -19,6 +19,12 @@ Explore included examples:
 [[List of Examples|1800-Examples]]
 
 
+Technical description:
+
+
+[[Introduction|3000-Technical-Description]]
+
+
 Please read before writing Wiki articles:
 
 
