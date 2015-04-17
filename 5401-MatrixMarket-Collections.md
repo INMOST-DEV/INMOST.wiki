@@ -54,7 +54,7 @@ To activate testing with options file add SOLVER_TEST001_OPTIONS_FILE string wit
 #Status
 
 
-Currently internal solver INNER_MLILUC is capable of solving 100% of the whole set on default parameters.
+Currently internal solver INNER_MPTILUC is capable of solving 95% of the SPARSKIT set on default parameters.
 
 
 ##Source
