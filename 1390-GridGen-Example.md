@@ -47,4 +47,3 @@ You can view the following tags:
 - `GLOBAL_ID` – global cell ID number
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/1390-GridGen-Example.md?pixel)](https://github.com/igrigorik/ga-beacon)

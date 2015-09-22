@@ -144,4 +144,3 @@ ResolveCompilerPaths.cmake
 
 files in cmake_find directory.
 
-[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/0206-Compilation-PETSc-Windows.md?pixel)](https://github.com/igrigorik/ga-beacon)

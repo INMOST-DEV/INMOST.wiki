@@ -26,4 +26,3 @@ make all
 ```
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/0405-Compilation-ParMETIS-Linux.md?pixel)](https://github.com/igrigorik/ga-beacon)

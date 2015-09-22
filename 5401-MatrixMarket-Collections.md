@@ -64,4 +64,3 @@ Currently internal solver INNER_MPTILUC is capable of solving 95% of the SPARSKI
 * MatrixMarket [http://math.nist.gov/MatrixMarket/](http://math.nist.gov/MatrixMarket/)
 * University of Florida Collection [http://www.cise.ufl.edu/research/sparse/matrices/](http://www.cise.ufl.edu/research/sparse/matrices/)
 
-[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/5401-MatrixMarket-Collections.md?pixel)](https://github.com/igrigorik/ga-beacon)

@@ -30,4 +30,3 @@ Please read before writing Wiki articles:
 
 [[Wiki Organization Proposal|9999-Wiki-Organization-Proposal]]
 
-[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/Home.md?pixel)](https://github.com/igrigorik/ga-beacon)

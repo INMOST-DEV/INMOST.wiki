@@ -72,4 +72,3 @@ make all
 ```
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/0402-Compilation-INMOST-Linux.md?pixel)](https://github.com/igrigorik/ga-beacon)

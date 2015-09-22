@@ -58,5 +58,4 @@ First you should get unique 4-digit number in accordance with:
 Then append to this number several short keywords that describe the test. Separate 4-digit number and keywords with spaces. Look into other articles for contents.
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/5002-Prepearing-test.md?pixel)](https://github.com/igrigorik/ga-beacon)
 

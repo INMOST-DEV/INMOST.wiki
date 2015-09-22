@@ -60,4 +60,3 @@ You can view the following tags:
 - `Solution` – the solution to the problem
 - `K` – tensor K (constant equal to 1 in this example)
 
-[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/1710-FVDiscr-Example.md?pixel)](https://github.com/igrigorik/ga-beacon)

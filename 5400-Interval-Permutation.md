@@ -54,4 +54,3 @@ PETSc solver will avoid permutation test since it cannot handle the situation.
 
 Test originated from [https://github.com/INM-RAS/INMOST/issues/6](https://github.com/INM-RAS/INMOST/issues/6)
 
-[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/5400-Interval-Permutation.md?pixel)](https://github.com/igrigorik/ga-beacon)

@@ -160,4 +160,3 @@ And there switch from Debug to Release mode.
 
 [[pics/compile_inmost_14.png]]
 
-[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/0203-Compilation-INMOST-Windows.md?pixel)](https://github.com/igrigorik/ga-beacon)

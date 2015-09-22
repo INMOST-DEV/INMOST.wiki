@@ -206,4 +206,3 @@ Proposed enumeration for documents:
 9900-9999 - Rules for writing Wiki, proposals
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/9999-Wiki-Organization-Proposal.md?pixel)](https://github.com/igrigorik/ga-beacon)

@@ -31,4 +31,3 @@ How to:
 * [[Organize tests with CMake|5004-Testing-With-CMake]]
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-59408561-4/wiki/5000-Testing.md?pixel)](https://github.com/igrigorik/ga-beacon)
