@@ -9,7 +9,7 @@ INMOST is compatible with ParMETIS version 4.0.3 and known to compile well with 
 Download ParMETIS version 4.0.3 from [http://glaros.dtc.umn.edu/gkhome/metis/parmetis/download](http://glaros.dtc.umn.edu/gkhome/metis/parmetis/download).
 
 
-ParMETIS installation guide recommends that you visit metis/include/methis.h and choose 
+ParMETIS installation guide recommends that you visit metis/include/metis.h and choose 
 IDXTYPEWIDTH and REALTYPEWIDTH to be 32 or 64. If you expect large meshes you may change `IDXTYPEWIDTH` to 64.
 
 
