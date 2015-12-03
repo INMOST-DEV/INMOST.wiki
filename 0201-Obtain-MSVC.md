@@ -18,7 +18,7 @@ With Visual Studio 2005 Express if CMake reports that it cannot compile simple p
 
 
 Step by step debugging in parallel environment is possible with Microsoft Visual Studio
-2010 Proffesional edition with MPI Cluster Debugger extension.
+2010 Professional edition with MPI Cluster Debugger extension.
 
 
 ##Download
