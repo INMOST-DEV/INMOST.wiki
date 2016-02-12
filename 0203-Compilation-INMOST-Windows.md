@@ -6,6 +6,7 @@ Please share any issues with this compilation guide at [https://github.com/INMOS
 
 This guide was tested with:
 
+* Microsoft Visual Studio 2013 Express and Professional Edition
 * Microsoft Visual Studio 2010 Professional Edition
 * Microsoft Visual Studio 2008 Express Edition
 * Misrosoft Visual Studio 2005 Express Edition
