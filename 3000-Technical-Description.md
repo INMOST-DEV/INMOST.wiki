@@ -4,13 +4,13 @@ Detailed technical description will be added in coming weeks.
 
 ## References
 
-- K. Terekhov. Application of octree-type adaptive grids to solution of filtration and hydrodynamics problems. Thesis (in Russian) [(PDF)](http://dodo.inm.ras.ru/~terekhov/thesis.pdf)
+- K. Terekhov. Application of octree-type adaptive grids to solution of filtration and hydrodynamics problems. Ph.D. Thesis, INM RAS, Moscow, 2013 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~terekhov/thesis.pdf)
 
 - Yu. Vassilevski, I. Konshin, G. Kopytov, K. Terekhov. INMOST – a software platform and a graphical environment for development of parallel numerical models on general meshes. ISBN 978-5-211-06480-5. Lomonosov Moscow State Univ. Publ., Moscow, 2013, 144 p. (in Russian) [(PDF)](http://dodo.inm.ras.ru/vassilevski/wp-content/uploads/2015/04/BOOK_inmost.pdf)
 
 - Yu. Vassilevski, I. Konshin, G. Kopytov, K. Terekhov, Software platform and graphical environment for development of parallel numerical models on general meshes. In: Proc. of Int. Conf. "Numerical geometry, grid generation and scientific computing" (NUMGRID2012) December 17-19, 2012. Dorodnicyn Computing Center of Russian Academy of Sciences, Moscow, 2012.
 
-- Yu. V. Vassilevski, I. N. Konshin, K. D. Nikitin, K. M. Terekhov, Development of parallel numerical models of multiphase flow based on software platform INMOST. In: Proc. of V scientific-practical conference on supercomputer technologies in the oil and gas industry. Mathematical methods, software and hardware (HPC-OilGas-2015). February 12-13, 2015, MSU, Moscow, pp. 71-75 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2015-OilGas-INK.pdf)
+- Yu. V. Vassilevski, I. N. Konshin, K. D. Nikitin, K. M. Terekhov, Development of parallel numerical models of multiphase flow based on software platform INMOST. In: Proc. of V scientific-practical conference on supercomputer technologies in the oil and gas industry. Mathematical methods, software and hardware (HPC-OilGas-2015). February 12-13, 2015, MSU, Moscow, pp. 71-75 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2015-OilGas-inmost-3ph.pdf)
 
 - I. Konshin, I. Kapyrin, K. Nikitin, K. Terekhov, Application of the parallel INMOST platform to subsurface flow and transport modelling, In: Proc. 11th International Conference on Parallel Processing and Applied Mathematics (PPAM 2015) September 6-9, 2015, Krakow, Poland (Eds. R. Wyrzykowski, E. Deelman, J. Dongarra, K. Karczewski, J. Kitowski, K. Wiatr). Vol. 9574 of Lecture Notes in Computer Science, Springer, 2016, pp. 277-286. [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-ppam-3ph.pdf)
 
