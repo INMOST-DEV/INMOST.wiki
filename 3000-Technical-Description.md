@@ -1,6 +1,6 @@
 # Technical Description
 
-Detailed technical description will be added in coming weeks.
+Detailed technical description will be added as well.
 
 ## References
 
