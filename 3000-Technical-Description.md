@@ -24,15 +24,13 @@ Detailed technical description will be added as well.
 
 - A. A. Danilov, K. M. Terekhov, I. N. Konshin, Y. V. Vassilevski. Parallel software platform INMOST: a framework for numerical modeling, Supercomputing Frontiers and Innovations (2015) V.2, No.4, 55-66. [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2015-sfi-inmost.pdf)
 
-- Yu. V. Vassilevski, I. V. Kapyrin, I. N. Konshin, Development of GeRa code based on parallel INMOST software platform using distributed meshes of general kind. In: Proc. of XIV Int. Seminar "Mathematical Models \& Modeling in Laser Plasma Processes \& Advanced Science Technologies" (LPpM3), July 4--9, 2016, Moscow, p. 93. [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-LPpM3-inmost.pdf)
-
-- F. V. Grigoriev, I. V. Kapyrin, I. N. Konshin, Software platform INMOST in the GeRa code to operate with the distributed mesh data. Mathematica Montisnigri, Vol. XXXVI (2016), 27-44 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-MathMont-gera-inmost.pdf)
-
 - Yu. V. Vassilevski, I. N. Konshin, V. K. Kramarenko, K. D. Nikitin, Modeling of multiphase flow based on platform INMOST: nonlinear discretization scheme, In: Proc. of VI scientific-practical conference on supercomputer technologies in the oil and gas industry. Mathematical methods, software and hardware (HPC-OilGas-2016). February 10-12, 2016, MSU, Moscow, pp. 80-83 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-OilGas-inmost-discr.pdf)
 
 - I. N. Konshin, K. D. Nikitin, Modeling of multiphase flow based on platform INMOST: linear systems solution, In: Proc. of VI scientific-practical conference on supercomputer technologies in the oil and gas industry. Mathematical methods, software and hardware (HPC-OilGas-2016). February 10-12, 2016, MSU, Moscow, pp. 83-87 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-OilGas-inmost-linsol.pdf)
 
-- Yu. V. Vassilevski, I. V. Kapyrin, I. N. Konshin, The usage of INMOST program platform in GeRa code to work with distributed meshes of general kind, In: Proc. of XIV International Seminar, LPpM3-2016, July 4-9, 2016, Moscow.
+- Yu. V. Vassilevski, I. V. Kapyrin, I. N. Konshin, Development of GeRa code based on parallel INMOST software platform using distributed meshes of general kind. In: Proc. of XIV Int. Seminar "Mathematical Models \& Modeling in Laser Plasma Processes \& Advanced Science Technologies" (LPpM3), July 4--9, 2016, Moscow, p. 93. [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-LPpM3-inmost.pdf)
+
+- F. V. Grigoriev, I. V. Kapyrin, I. N. Konshin, Software platform INMOST in the GeRa code to operate with the distributed mesh data. Mathematica Montisnigri, Vol. XXXVI (2016), 27-44 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-MathMont-gera-inmost.pdf)
 
 - I. V. Kapyrin, F. V. Grigoriev, I. N. Konshin, Geomigration and geofiltration modelling in the numerical code GeRa, In: Russian Supercomputing Days: Proc. of the Int. Conf. (September 26-27, 2016, Moscow, Russia), Moscow State University, Moscow, 2016, pp. 133-139 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-RuSCDays-gera.pdf)
 
