@@ -6,9 +6,19 @@ Detailed technical description will be added as well.
 
 - K. Terekhov. Application of octree-type adaptive grids to solution of filtration and hydrodynamics problems. Ph.D. Thesis, INM RAS, Moscow, 2013 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~terekhov/thesis.pdf)
 
+- A. A. Danilov, K. M. Terekhov, I. N. Konshin, Y. V. Vassilevski. Parallel software platform INMOST: a framework for numerical modeling, Supercomputing Frontiers and Innovations (2015) V.2, No.4, 55-66. [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2015-sfi-inmost.pdf)
+
+- A. Danilov, K. Terekhov, I. Konshin, Yu. Vassilevski, The structure of INMOST program platform and its usage for numerical modeling problems, In: Proc. of Russian Supercomputing Days 2015, Moscow State Univ. Publ., Moscow, 2015, pp. 104-109. [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2015-RuSCDays-inmost.pdf)
+
 - Yu. Vassilevski, I. Konshin, G. Kopytov, K. Terekhov. INMOST – a software platform and a graphical environment for development of parallel numerical models on general meshes. ISBN 978-5-211-06480-5. Lomonosov Moscow State Univ. Publ., Moscow, 2013, 144 p. (in Russian) [(PDF)](http://dodo.inm.ras.ru/vassilevski/wp-content/uploads/2015/04/BOOK_inmost.pdf)
 
 - Yu. Vassilevski, I. Konshin, G. Kopytov, K. Terekhov, Software platform and graphical environment for development of parallel numerical models on general meshes. In: Proc. of Int. Conf. "Numerical geometry, grid generation and scientific computing" (NUMGRID2012) December 17-19, 2012. Dorodnicyn Computing Center of Russian Academy of Sciences, Moscow, 2012. (in Russian) [(slides)](http://dodo.inm.ras.ru/~konshin/papers/2012-numgrid-inmost-slides.pdf)
+
+- D. V. Bagaev, A. I. Burachkovski, I. N. Konshin, K. D. Terekhov, INMOST software platform (development in 2016): Dynamic distributed grids, automatic differentiation and linear solvers, In: Proc. of the Third meeting of national developers of CFD codes "National CFD codes - 2016", December 3-4, 2016, IMM RAS, Moscow. (in Russian) [(slides)](http://dodo.inm.ras.ru/~konshin/papers/2016-cfd-weekend-slides.pdf)
+
+- D. V. Bagaev, A. I. Burachkovski, A. A. Danilov, I. N. Konshin, K. D. Terekhov, Development of {INMOST} software platform: dynamic grids, linear solvers and automatic differentiation, In: Russian Supercomputing Days: Proc. of the Int. Conf. (September 26-27, 2016, Moscow, Russia). Moscow State University, Moscow, 2016, pp. 543-555 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-RuSCDays-inmost.pdf)
+
+## Applications of INMOST
 
 - Yu. V. Vassilevski, I. N. Konshin, K. D. Nikitin, K. M. Terekhov, Development of parallel numerical models of multiphase flow based on software platform INMOST. In: Proc. of V scientific-practical conference on supercomputer technologies in the oil and gas industry. Mathematical methods, software and hardware (HPC-OilGas-2015). February 12-13, 2015, MSU, Moscow, pp. 71-75 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2015-OilGas-inmost-3ph.pdf)
 
@@ -20,10 +30,6 @@ Detailed technical description will be added as well.
 
 - I. Konshin, I. Kaporin, K. Nikitin, Yu. Vassilevski, Parallel linear systems solution for multiphase flow problems in the INMOST framework, In: Proc. of Russian Supercomputing Days 2015, Moscow State Univ. Publ., Moscow, 2015, pp. 96-103. [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2015-RuSCDays-linsol.pdf)
 
-- A. Danilov, K. Terekhov, I. Konshin, Yu. Vassilevski, The structure of INMOST program platform and its usage for numerical modeling problems, In: Proc. of Russian Supercomputing Days 2015, Moscow State Univ. Publ., Moscow, 2015, pp. 104-109. [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2015-RuSCDays-inmost.pdf)
-
-- A. A. Danilov, K. M. Terekhov, I. N. Konshin, Y. V. Vassilevski. Parallel software platform INMOST: a framework for numerical modeling, Supercomputing Frontiers and Innovations (2015) V.2, No.4, 55-66. [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2015-sfi-inmost.pdf)
-
 - Yu. V. Vassilevski, I. N. Konshin, V. K. Kramarenko, K. D. Nikitin, Modeling of multiphase flow based on platform INMOST: nonlinear discretization scheme, In: Proc. of VI scientific-practical conference on supercomputer technologies in the oil and gas industry. Mathematical methods, software and hardware (HPC-OilGas-2016). February 10-12, 2016, MSU, Moscow, pp. 80-83 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-OilGas-inmost-discr.pdf)
 
 - I. N. Konshin, K. D. Nikitin, Modeling of multiphase flow based on platform INMOST: linear systems solution, In: Proc. of VI scientific-practical conference on supercomputer technologies in the oil and gas industry. Mathematical methods, software and hardware (HPC-OilGas-2016). February 10-12, 2016, MSU, Moscow, pp. 83-87 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-OilGas-inmost-linsol.pdf)
@@ -34,12 +40,8 @@ Detailed technical description will be added as well.
 
 - I. V. Kapyrin, F. V. Grigoriev, I. N. Konshin, Geomigration and geofiltration modelling in the numerical code GeRa, In: Russian Supercomputing Days: Proc. of the Int. Conf. (September 26-27, 2016, Moscow, Russia), Moscow State University, Moscow, 2016, pp. 133-139 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-RuSCDays-gera.pdf)
 
-- D. V. Bagaev, A. I. Burachkovski, A. A. Danilov, I. N. Konshin, K. D. Terekhov, Development of {INMOST} software platform: dynamic grids, linear solvers and automatic differentiation, In: Russian Supercomputing Days: Proc. of the Int. Conf. (September 26-27, 2016, Moscow, Russia). Moscow State University, Moscow, 2016, pp. 543-555 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-RuSCDays-inmost.pdf)
-
 - I. N. Konshin and V. K. Kramarenko and K. D. Nikitin and K. M. Terekhov, Modeling of multiphase flows based on parallel platform INMOST. In: Russian Supercomputing Days: Proc. of the Int. Conf. (September 26-27, 2016, Moscow, Russia). Moscow State University, Moscow, 2016, pp. 288-293 (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-RuSCDays-3ph.pdf)
 
 - A. I. Burachkovski, I. N. Konshin, Dynamic refining grids in the framework of software platform INMOST, In: Proc. of Int. Conference "Numerical geometry, grid generation and scientific computing" (NUMGRID2016), October 31 - November 2, 2016, Dorodnicyn Computing Center, FRC IC RAS, Moscow, 5 p. (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2016-numgrid-dynamic.pdf)
-
-- D. V. Bagaev, A. I. Burachkovski, I. N. Konshin, K. D. Terekhov, INMOST software platform (development in 2016): Dynamic distributed grids, automatic differentiation and linear solvers, In: Proc. of the Third meeting of national developers of CFD codes "National CFD codes - 2016", December 3-4, 2016, IMM RAS, Moscow. (in Russian) [(slides)](http://dodo.inm.ras.ru/~konshin/papers/2016-cfd-weekend-slides.pdf)
 
 - D. V. Bagaev, I. N. Konshin, K. D. Nikitin, Solution of linear systems for multiphase flow problems in the framework of software platform INMOST, In: Proc. of VII scientific-practical conference on supercomputer technologies in the oil and gas industry. Mathematical methods, software and hardware (HPC-OilGas-2017). February 16-17, 2017, MSU, Moscow (in Russian) [(PDF)](http://dodo.inm.ras.ru/~konshin/papers/2017-OilGas-inmost-linsol.pdf)
