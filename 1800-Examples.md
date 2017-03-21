@@ -4,16 +4,12 @@
 
 [[Parallel Grid Generation Example|1390-GridGen-Example]]
 
+[[Dynamic Distributed Octree Mesh|1490-Distributed-Octree-Mesh-Example]]
+
 ## Examples for Solver class
 
-[[Solve the Matrix stored in mtx format|1590-MatSolve-Example]]
+[[Solve the Matrix Stored in MTX Format|1590-MatSolve-Example]]
 
 ## Examples for multiple modules usage
 
 [[Parallel Finite Volume Discretization|1710-FVDiscr-Example]]
-
-## Examples for dynamic distributed Octree mesh
-
-[[Dynamic Distributed Octree Mesh|1490-Distributed-Octree-Mesh-Example]]
-
-
