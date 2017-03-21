@@ -12,7 +12,7 @@
 
 [[Parallel Finite Volume Discretization|1710-FVDiscr-Example]]
 
-## Examples for Dynamic Distributed Octree Mesh
+## Examples for dynamic distributed Octree mesh
 
 [[Dynamic Distributed Octree Mesh|1490-Distributed-Octree-Mesh-Example]]
 
