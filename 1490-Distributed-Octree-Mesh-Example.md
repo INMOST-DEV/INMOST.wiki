@@ -1,6 +1,6 @@
 # Dynamic Distributed Octree Mesh Example
 
-The code for this example is located in `examples/Octree`
+The code for this example is located in `Examples/Octree`
 
 ## Brief
 
