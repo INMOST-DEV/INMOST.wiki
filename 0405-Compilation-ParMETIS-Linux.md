@@ -54,9 +54,9 @@ Once you have compiled ParMETIS, provide the following options to CMake configur
 cmake -DUSE_SOLVER_METIS=ON \
       -DUSE_PARTITIONER_PARMETIS=ON \
       -DMETIS_LIBRARY="$home/parmetis-build/libmetis/libmetis.a" \
-      -DMETIS_INCLUDE_PATH="$home/parmetis-4.0.3/metis/include" \
+      -DMETIS_INCLUDE_DIR="$home/parmetis-4.0.3/metis/include" \
       -DPARMETIS_LIBRARY="$home/parmetis-library/libparmetis/libparmetis.a" \
-      -DPARMETIS_INCLUDE_PATH="$home/parmetis-4.0.3/include"
+      -DPARMETIS_INCLUDE_DIR="$home/parmetis-4.0.3/include"
 ```
 
 Install ParMETIS with PETSc
