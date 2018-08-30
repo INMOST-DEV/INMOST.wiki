@@ -22,6 +22,7 @@ Install Cygwin. When prompted to install Cygwin packages check Devel and Python 
 
 
 [[pics/compile_petsc_1.png]]
+![Compile petsc 1](pics/compile_petsc_1.png)
 
 
 In Windows Start menu search for Visual Studio Command Prompt or Visual Studio Win64 Command Prompt, depending on whether you want to generate 32-bit or 64-bit binaries.
