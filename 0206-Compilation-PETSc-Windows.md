@@ -73,7 +73,7 @@ Now we will run PETSc configure script. We will have to tell it where to find Mi
 ``
 
 
-Please note that there are also flags provided for compilers. First `-O2` flag tells compiler to optimize everything, then `-MD` tells which runtime library should be used. It is very important that runtime libraries match across all of your libraries, otherwise your final executable will not compile or running it will result in segmentation faults or heap corruption which will be really hard to resolve. Flag for runtime library provided here should match with flag in your final application as well as flag in INMOST library. The `-wd4996` flag suppress specific compiler warning from output. Depending on the system you build for you may choose `msmpi.lib' either from `amd64' folder or `i386' folder.
+Please note that there are also flags provided for compilers. First `-O2` flag tells compiler to optimize everything, then `-MD` tells which runtime library should be used. It is very important that runtime libraries match across all of your libraries, otherwise your final executable will not compile or running it will result in segmentation faults or heap corruption which will be really hard to resolve. Flag for runtime library provided here should match with flag in your final application as well as flag in INMOST library. The `-wd4996` flag suppress specific compiler warning from output. Depending on the system you build for you may choose `msmpi.lib` either from `amd64` folder or `i386` folder.
 
 
 Be patient since configuration script takes quite a time. Once finished, PETSc script will provide you with some information on build options.
