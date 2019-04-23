@@ -18,7 +18,7 @@ Official guide for compiling PETSc with Cygwin on Windows is available here:
 Below presented minimalistic guide that uses only Visual Studio compiler and Microsoft MPI library.
 
 
-Install Cygwin. When prompted to install Cygwin packages check Devel and Python packages to be installed.
+Install Cygwin. When prompted to install Cygwin packages check `cygwin-devel' and `python2' packages to be installed.
 
 
 ![pic1](pics/compile_petsc_1.png)
@@ -48,10 +48,10 @@ Type and run `cl` command from appeared console, it should not complain that it 
 ![pic3](pics/compile_petsc_3.png)
 
 
-Type `export PATH="/usr/bin:$PATH"` command in console. This will let you use Cygwin binaries. Notice that '/usr/bin' should go first, this will make Cygwin binaries prefferable over binaries with matching names.
+Type `export PATH="/usr/bin:$PATH"` command in console. This will let you use Cygwin binaries. Notice that '/usr/bin' should go first, this will make Cygwin binaries preferable over binaries with matching names.
 
 
-To avoid conflict between link.exe executables in Cygwin and Visual Studio run command `mv /usr/bin/link.exe /usr/bin/link-cygwin.exe`. At the end we should not forget to return it back so that Cygwin will be still usable.
+To avoid conflict between `link.exe' executables in Cygwin and Visual Studio run command `mv /usr/bin/link.exe /usr/bin/link-cygwin.exe`. At the end we should not forget to return it back so that Cygwin will be still usable.
 
 
 Now switch to the petsc_source_dir directory. Type `bin/win32fe/win32fe.exe cl` it should return you some information on which flags can be passed to Visual Studio compiler. We just check that it works.
@@ -60,7 +60,7 @@ Now switch to the petsc_source_dir directory. Type `bin/win32fe/win32fe.exe cl` 
 ![pic4](pics/compile_petsc_4.png)
 
 
-Now for win32fe.exe to be accessable from console type ``export PATH="$PATH:`pwd`/bin/win32fe"``. Check that you can run win32fe from console
+Now for win32fe.exe to be accessible from console type ``export PATH="$PATH:`pwd`/lib/petsc/bin/win32fe/"``. Check that you can run win32fe from console
 
 
 ![pic5](pics/compile_petsc_5.png)
@@ -69,11 +69,11 @@ Now for win32fe.exe to be accessable from console type ``export PATH="$PATH:`pwd
 Now we will run PETSc configure script. We will have to tell it where to find Microsoft MPI library. Typically it is installed to "C:\Program Files\Microsoft HPC Pack 2012\". Assuming this folder is correct type the command to run PETSc configuration script:
 
 ``
-./configure --with-cc="win32fe cl" --with-fc=0 --download-f2cblaslapack --with-mpi-include="/cygdrive/c/Program Files/Microsoft HPC Pack 2012/Inc/" --with-mpi-lib=['/cygdrive/c/Program Files/Microsoft HPC Pack 2012/Lib/amd64/msmpi.lib'] --with-mpi-mpiexec="/cygdrive/c/Program Files/Microsoft HPC Pack 2012/Bin/mpiexec.exe" --with-debugging=0 -CFLAGS='-O2 -MD -wd4996' -CXXFLAGS='-O2 -MD -wd4996'
+./configure --with-cc="win32fe cl" --with-fc=0 --download-f2cblaslapack --with-mpi-include="/cygdrive/c/Program Files/Microsoft MPI/Inc/" --with-mpi-lib=['/cygdrive/c/Program Files/Microsoft MPI/Lib/amd64/msmpi.lib'] --with-mpi-mpiexec="/cygdrive/c/Program Files/Microsoft MPI/Bin/mpiexec.exe" --with-debugging=0 -CFLAGS='-O2 -MD -wd4996' -CXXFLAGS='-O2 -MD -wd4996'
 ``
 
 
-Please note that there are also flags provided for compilers. First `-O2` flag tells compiler to optimize everything, then `-MD` tells which runtime library should be used. It is very important that runtime libraries match across all of your libraries, otherwise your final executable will not compile or running it will result in segmentation faults or heap corruption which will be really hard to resolve. Flag for runtime library provided here should match with flag in your final application as well as flag in INMOST library. The `-wd4996` flag suppress specific compiler warning from output.
+Please note that there are also flags provided for compilers. First `-O2` flag tells compiler to optimize everything, then `-MD` tells which runtime library should be used. It is very important that runtime libraries match across all of your libraries, otherwise your final executable will not compile or running it will result in segmentation faults or heap corruption which will be really hard to resolve. Flag for runtime library provided here should match with flag in your final application as well as flag in INMOST library. The `-wd4996` flag suppress specific compiler warning from output. Depending on the system you build for you may choose `msmpi.lib' either from `amd64' folder or `i386' folder.
 
 
 Be patient since configuration script takes quite a time. Once finished, PETSc script will provide you with some information on build options.
