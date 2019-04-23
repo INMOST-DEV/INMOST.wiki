@@ -3,7 +3,7 @@ Compilation Guide for INMOST with PETSc linear solvers
 
 INMOST may be configured with optional PETSc support. In this case INMOST will support calling linear solvers from PETSc package, i.e. you will be able to activate Solver::PETSc package in Solver::Solver constructor.
 
-Download PETSc from [http://www.mcs.anl.gov/petsc/download/index.html](http://www.mcs.anl.gov/petsc/download/index.html) and unarchive to petsc_source_path. This guide is tested with PETSc version 3.5.2.
+Download PETSc from [http://www.mcs.anl.gov/petsc/download/index.html](http://www.mcs.anl.gov/petsc/download/index.html) and unarchive to `petsc_source_path`. This guide is tested with PETSc version 3.5.2.
 
 
 In order to compile PETSc you will need to obtain and install Cygwin with python and developer tools. You can obtain Cygwin from [https://www.cygwin.com/](https://www.cygwin.com/), search for setup-x86.exe, or setup-x86_64.exe.
@@ -51,10 +51,10 @@ Type and run `cl` command from appeared console, it should not complain that it 
 Type `export PATH="/usr/bin:$PATH"` command in console. This will let you use Cygwin binaries. Notice that '/usr/bin' should go first, this will make Cygwin binaries preferable over binaries with matching names.
 
 
-To avoid conflict between `link.exe' executables in Cygwin and Visual Studio run command `mv /usr/bin/link.exe /usr/bin/link-cygwin.exe`. At the end we should not forget to return it back so that Cygwin will be still usable.
+To avoid conflict between `link.exe` executables in Cygwin and Visual Studio run command `mv /usr/bin/link.exe /usr/bin/link-cygwin.exe`. At the end we should not forget to return it back so that Cygwin will be still usable.
 
 
-Now switch to the petsc_source_dir directory. Type `lib/petsc/bin/win32fe/win32fe.exe cl` it should return you some information on which flags can be passed to Visual Studio compiler. We just check that it works.
+Now switch to the `petsc_source_dir` directory. Type `lib/petsc/bin/win32fe/win32fe.exe cl` it should return you some information on which flags can be passed to Visual Studio compiler. We just check that it works.
 
 
 ![pic4](pics/compile_petsc_4.png)
