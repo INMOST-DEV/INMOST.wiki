@@ -3,7 +3,7 @@ Compilation Guide for INMOST with PETSc linear solvers
 
 INMOST may be configured with optional PETSc support. In this case INMOST will support calling linear solvers from PETSc package, i.e. you will be able to activate Solver::PETSc package in Solver::Solver constructor.
 
-Download PETSc from [http://www.mcs.anl.gov/petsc/download/index.html](http://www.mcs.anl.gov/petsc/download/index.html) and unarchive to `petsc_source_path`. This guide is tested with PETSc version 3.5.2.
+Download PETSc from [http://www.mcs.anl.gov/petsc/download/index.html](http://www.mcs.anl.gov/petsc/download/index.html) and unarchive to `petsc_source_path`. This guide is tested with PETSc version 3.11.1.
 
 
 In order to compile PETSc you will need to obtain and install Cygwin with python and developer tools. You can obtain Cygwin from [https://www.cygwin.com/](https://www.cygwin.com/), search for setup-x86.exe, or setup-x86_64.exe.
