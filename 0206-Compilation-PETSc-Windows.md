@@ -18,7 +18,7 @@ Official guide for compiling PETSc with Cygwin on Windows is available here:
 Below presented minimalistic guide that uses only Visual Studio compiler and Microsoft MPI library.
 
 
-Install Cygwin. When prompted to install Cygwin packages check `cygwin-devel' and `python2' packages to be installed.
+Install Cygwin. When prompted to install Cygwin packages check to install `Devel' and `Python' categories to be installed. Note that you have to enter category view of Cygwin in order to install entire category.
 
 
 ![pic1](pics/compile_petsc_1.png)
