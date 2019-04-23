@@ -54,7 +54,7 @@ Type `export PATH="/usr/bin:$PATH"` command in console. This will let you use Cy
 To avoid conflict between `link.exe' executables in Cygwin and Visual Studio run command `mv /usr/bin/link.exe /usr/bin/link-cygwin.exe`. At the end we should not forget to return it back so that Cygwin will be still usable.
 
 
-Now switch to the petsc_source_dir directory. Type `bin/win32fe/win32fe.exe cl` it should return you some information on which flags can be passed to Visual Studio compiler. We just check that it works.
+Now switch to the petsc_source_dir directory. Type `lib/petsc/win32fe/win32fe.exe cl` it should return you some information on which flags can be passed to Visual Studio compiler. We just check that it works.
 
 
 ![pic4](pics/compile_petsc_4.png)
