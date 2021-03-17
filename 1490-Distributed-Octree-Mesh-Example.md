@@ -1,6 +1,6 @@
 # Dynamic Distributed Octree Mesh Example
 
-The code for this example is located in `Examples/Octree`
+The code for this example is located in `Examples/Octree` (moved to https://github.com/INMOST-DEV/INMOST-Graphics/tree/master/Octree)
 
 ## Brief
 
