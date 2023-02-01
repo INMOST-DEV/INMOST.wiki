@@ -17,11 +17,8 @@ In the latter case the direction of diagonal plane is changed in staggered order
 
 Two images below show cuts through the generated volume meshes with prismatic and cubic cells.
 
-![pic1](pics/gridgen_prism.png|height=330px)
-![pic2](pics/gridgen_cube.png|height=330px)
-![pic1](https://user-images.githubusercontent.com/6803580/216011908-a831e7d5-4c66-480a-8c41-c2c0fdb0e464.png)
-![pic2](https://user-images.githubusercontent.com/6803580/216011938-134185bb-b24f-4904-ac65-d269b47f525f.png)
-
+![pic1](pics/gridgen_prism.png)
+![pic2](pics/gridgen_cube.png)
 
 ## Arguments
 ```
